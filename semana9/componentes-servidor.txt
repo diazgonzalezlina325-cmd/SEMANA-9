@@ -1,0 +1,46 @@
+COMPONENTES DEL SERVIDOR EXPRESS - SEMANA 9
+============================================
+
+1. SISTEMA OPERATIVO
+====================
+Linux (Ubuntu 24.04.4 LTS) es el entorno base que proporciona los recursos del sistema.
+Gestiona la memoria, procesamiento y permite que Node.js se ejecute con los permisos necesarios.
+En este caso, actúa como anfitrión del servidor web.
+
+2. NODE.JS
+===========
+Node.js es el runtime de JavaScript que interpreta y ejecuta el código server.js.
+Proporciona módulos como Express y gestiona las conexiones de red para recibir solicitudes HTTP.
+Sin Node.js, no podríamos ejecutar aplicaciones JavaScript en el lado del servidor.
+
+3. APLICACIÓN server.js
+========================
+server.js es el archivo que contiene la lógica de la aplicación Express.
+Define las rutas (/ y /estado) que el servidor puede atender y qué respuesta dar a cada una.
+Es el "cerebro" del servidor que decide cómo procesar las solicitudes entrantes.
+
+4. PUERTO
+==========
+El puerto 3000 es el canal específico por el cual el servidor escucha conexiones de clientes.
+Permite que múltiples servicios corran en la misma máquina usando puertos diferentes (3000, 3001, 8000, etc.).
+En la URL http://localhost:3000, el número 3000 especifica exactamente dónde conectarse.
+
+5. LOGS
+========
+Los logs son mensajes que imprime el servidor en la terminal para informar su estado.
+El mensaje "Servidor ejecutándose en puerto 3000" es un log que confirma el inicio exitoso.
+Los logs ayudan a diagnosticar problemas y monitorear el comportamiento de la aplicación en tiempo real.
+
+FLUJO DE INTEGRACIÓN
+====================
+Sistema Operativo (Ubuntu)
+        ↓
+    Node.js (runtime)
+        ↓
+    server.js (aplicación)
+        ↓
+    Puerto 3000 (canal)
+        ↓
+    Logs (información)
+        ↓
+    Cliente conectado → Respuesta del servidor

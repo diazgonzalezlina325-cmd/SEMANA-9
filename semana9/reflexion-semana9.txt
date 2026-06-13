@@ -1,0 +1,2 @@
+¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen de manera estable y segura en un servidor?
+Es importante que las plataformas tecnológicas funcionen de manera estable y segura en un servidor porque así los usuarios pueden acceder a los servicios sin interrupciones y con confianza. Además, se protege la información de la comunidad, se evitan pérdidas de datos y se garantiza que la plataforma esté disponible cuando sea necesaria.
